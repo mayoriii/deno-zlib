@@ -1,0 +1,10 @@
+{
+	"fmt": {
+		"indentWidth": 4,
+		"useTabs": true
+	},
+	"tasks": {
+		"dev": "deno run -A --watch main.ts",
+		"test": "deno run -A --watch test.ts"
+	}
+}
